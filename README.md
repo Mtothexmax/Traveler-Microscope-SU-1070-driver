@@ -6,7 +6,7 @@
 
 ## Installation Windows 10/11
 
-### Voraussetzung: Treibersignatur-Prüfung deaktivieren
+### Voraussetzung (hat bei mir auch ohne diesen Schritt geklappt): Treibersignatur-Prüfung deaktivieren
 
 Da der Treiber von 2009 ist und keine gültige SHA-2 Signatur für Windows 10/11 64-Bit hat, muss die Treibersignatur einmalig deaktiviert werden:
 
